@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_title">Startup Time</string>
+    <string name="app_subtitle">Datadog SDK cold-start benchmark</string>
+    <string name="app_action">Tap me</string>
+</resources>

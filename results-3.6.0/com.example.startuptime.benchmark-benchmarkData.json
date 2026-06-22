@@ -1,0 +1,325 @@
+{
+    "context": {
+        "build": {
+            "brand": "samsung",
+            "device": "dm1q",
+            "fingerprint": "samsung/dm1qxxx/dm1q:16/BP2A.250605.031.A3/S911BXXS8EZA1:user/release-keys",
+            "id": "BP2A.250605.031.A3",
+            "model": "SM-S911B",
+            "type": "user",
+            "version": {
+                "codename": "REL",
+                "sdk": 36
+            }
+        },
+        "cpuCoreCount": 8,
+        "cpuLocked": false,
+        "cpuMaxFreqHz": 3360000000,
+        "memTotalBytes": 7417593856,
+        "sustainedPerformanceModeEnabled": false,
+        "artMainlineVersion": 361501120,
+        "osCodenameAbbreviated": "REL",
+        "compilationMode": "run-from-apk",
+        "payload": {}
+    },
+    "benchmarks": [
+        {
+            "name": "startupCold",
+            "params": {},
+            "className": "com.example.startuptime.benchmark.StartupBenchmark",
+            "totalRunTimeNs": 374814819701,
+            "metrics": {
+                "DD.Datadog.initializeCount": {
+                    "minimum": 1.0,
+                    "maximum": 1.0,
+                    "median": 1.0,
+                    "coefficientOfVariation": 0.0,
+                    "runs": [
+                        1.0,
+                        1.0,
+                        1.0,
+                        1.0,
+                        1.0,
+                        1.0,
+                        1.0,
+                        1.0,
+                        1.0,
+                        1.0
+                    ]
+                },
+                "DD.Datadog.initializeSumMs": {
+                    "minimum": 12.355781,
+                    "maximum": 16.69375,
+                    "median": 13.8500515,
+                    "coefficientOfVariation": 0.09703158106137245,
+                    "runs": [
+                        16.69375,
+                        13.172448,
+                        12.591146,
+                        13.465781,
+                        13.922447,
+                        13.777656,
+                        12.355781,
+                        14.760416,
+                        15.520885,
+                        15.126875
+                    ]
+                },
+                "DD.Logs.enableCount": {
+                    "minimum": 1.0,
+                    "maximum": 1.0,
+                    "median": 1.0,
+                    "coefficientOfVariation": 0.0,
+                    "runs": [
+                        1.0,
+                        1.0,
+                        1.0,
+                        1.0,
+                        1.0,
+                        1.0,
+                        1.0,
+                        1.0,
+                        1.0,
+                        1.0
+                    ]
+                },
+                "DD.Logs.enableSumMs": {
+                    "minimum": 0.535573,
+                    "maximum": 1.150313,
+                    "median": 0.6394275,
+                    "coefficientOfVariation": 0.2713016242164562,
+                    "runs": [
+                        0.598385,
+                        0.607553,
+                        0.927917,
+                        0.581146,
+                        0.736302,
+                        0.565416,
+                        0.535573,
+                        0.671302,
+                        1.150313,
+                        0.742083
+                    ]
+                },
+                "DD.OkHttp.setupCount": {
+                    "minimum": 1.0,
+                    "maximum": 1.0,
+                    "median": 1.0,
+                    "coefficientOfVariation": 0.0,
+                    "runs": [
+                        1.0,
+                        1.0,
+                        1.0,
+                        1.0,
+                        1.0,
+                        1.0,
+                        1.0,
+                        1.0,
+                        1.0,
+                        1.0
+                    ]
+                },
+                "DD.OkHttp.setupSumMs": {
+                    "minimum": 4.012187,
+                    "maximum": 6.421875,
+                    "median": 4.3002865,
+                    "coefficientOfVariation": 0.15730514972826862,
+                    "runs": [
+                        4.037916,
+                        4.266302,
+                        4.012187,
+                        4.933959,
+                        4.326823,
+                        4.930416,
+                        4.13901,
+                        4.782031,
+                        4.27375,
+                        6.421875
+                    ]
+                },
+                "DD.Rum.enableCount": {
+                    "minimum": 1.0,
+                    "maximum": 1.0,
+                    "median": 1.0,
+                    "coefficientOfVariation": 0.0,
+                    "runs": [
+                        1.0,
+                        1.0,
+                        1.0,
+                        1.0,
+                        1.0,
+                        1.0,
+                        1.0,
+                        1.0,
+                        1.0,
+                        1.0
+                    ]
+                },
+                "DD.Rum.enableSumMs": {
+                    "minimum": 9.407187,
+                    "maximum": 14.940781,
+                    "median": 13.050807500000001,
+                    "coefficientOfVariation": 0.16267971848100368,
+                    "runs": [
+                        13.195052,
+                        13.238854,
+                        9.558645,
+                        12.473073,
+                        14.915156,
+                        12.906563,
+                        9.407187,
+                        10.299635,
+                        14.940781,
+                        13.408282
+                    ]
+                },
+                "DD.Trace.enableCount": {
+                    "minimum": 1.0,
+                    "maximum": 1.0,
+                    "median": 1.0,
+                    "coefficientOfVariation": 0.0,
+                    "runs": [
+                        1.0,
+                        1.0,
+                        1.0,
+                        1.0,
+                        1.0,
+                        1.0,
+                        1.0,
+                        1.0,
+                        1.0,
+                        1.0
+                    ]
+                },
+                "DD.Trace.enableSumMs": {
+                    "minimum": 0.456041,
+                    "maximum": 0.699844,
+                    "median": 0.512344,
+                    "coefficientOfVariation": 0.1296003714053115,
+                    "runs": [
+                        0.479636,
+                        0.456041,
+                        0.529896,
+                        0.511719,
+                        0.537604,
+                        0.480521,
+                        0.495157,
+                        0.512969,
+                        0.558281,
+                        0.699844
+                    ]
+                },
+                "DD.init.totalCount": {
+                    "minimum": 1.0,
+                    "maximum": 1.0,
+                    "median": 1.0,
+                    "coefficientOfVariation": 0.0,
+                    "runs": [
+                        1.0,
+                        1.0,
+                        1.0,
+                        1.0,
+                        1.0,
+                        1.0,
+                        1.0,
+                        1.0,
+                        1.0,
+                        1.0
+                    ]
+                },
+                "DD.init.totalSumMs": {
+                    "minimum": 28.158333,
+                    "maximum": 37.603125,
+                    "median": 33.871224,
+                    "coefficientOfVariation": 0.09586721623719484,
+                    "runs": [
+                        36.176875,
+                        32.84875,
+                        29.08052,
+                        33.910677,
+                        35.543229,
+                        33.831771,
+                        28.158333,
+                        32.455625,
+                        37.557812,
+                        37.603125
+                    ]
+                },
+                "timeToInitialDisplayMs": {
+                    "minimum": 301.984062,
+                    "maximum": 443.428385,
+                    "median": 330.4160675,
+                    "coefficientOfVariation": 0.12016640201177496,
+                    "runs": [
+                        443.428385,
+                        329.217864,
+                        309.60151,
+                        331.614271,
+                        353.760521,
+                        343.919427,
+                        301.984062,
+                        327.508334,
+                        313.63901,
+                        371.963541
+                    ]
+                }
+            },
+            "sampledMetrics": {},
+            "warmupIterations": 0,
+            "repeatIterations": 10,
+            "thermalThrottleSleepSeconds": 0,
+            "profilerOutputs": [
+                {
+                    "type": "PerfettoTrace",
+                    "label": "Trace Iteration 0",
+                    "filename": "StartupBenchmark_startupCold_iter000_2026-06-22-09-50-52.perfetto-trace"
+                },
+                {
+                    "type": "PerfettoTrace",
+                    "label": "Trace Iteration 1",
+                    "filename": "StartupBenchmark_startupCold_iter001_2026-06-22-09-51-29.perfetto-trace"
+                },
+                {
+                    "type": "PerfettoTrace",
+                    "label": "Trace Iteration 2",
+                    "filename": "StartupBenchmark_startupCold_iter002_2026-06-22-09-52-06.perfetto-trace"
+                },
+                {
+                    "type": "PerfettoTrace",
+                    "label": "Trace Iteration 3",
+                    "filename": "StartupBenchmark_startupCold_iter003_2026-06-22-09-52-43.perfetto-trace"
+                },
+                {
+                    "type": "PerfettoTrace",
+                    "label": "Trace Iteration 4",
+                    "filename": "StartupBenchmark_startupCold_iter004_2026-06-22-09-53-21.perfetto-trace"
+                },
+                {
+                    "type": "PerfettoTrace",
+                    "label": "Trace Iteration 5",
+                    "filename": "StartupBenchmark_startupCold_iter005_2026-06-22-09-53-58.perfetto-trace"
+                },
+                {
+                    "type": "PerfettoTrace",
+                    "label": "Trace Iteration 6",
+                    "filename": "StartupBenchmark_startupCold_iter006_2026-06-22-09-54-35.perfetto-trace"
+                },
+                {
+                    "type": "PerfettoTrace",
+                    "label": "Trace Iteration 7",
+                    "filename": "StartupBenchmark_startupCold_iter007_2026-06-22-09-55-12.perfetto-trace"
+                },
+                {
+                    "type": "PerfettoTrace",
+                    "label": "Trace Iteration 8",
+                    "filename": "StartupBenchmark_startupCold_iter008_2026-06-22-09-55-49.perfetto-trace"
+                },
+                {
+                    "type": "PerfettoTrace",
+                    "label": "Trace Iteration 9",
+                    "filename": "StartupBenchmark_startupCold_iter009_2026-06-22-09-56-26.perfetto-trace"
+                }
+            ]
+        }
+    ]
+}
